@@ -389,5 +389,10 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="4.12.0" />
   </ItemGroup>
 
+  <!-- TODO: Revert before merging. Microsoft.DotNet.ILDisassembler built locally from dotnet/runtime. -->
+  <PropertyGroup>
+    <ILDisassemblerPackageVersion>12.0.0-dev</ILDisassemblerPackageVersion>
+  </PropertyGroup>
+
   <Import Project="$(MSBuildThisFileDirectory)Directory.Packages.props.user" Condition="Exists('$(MSBuildThisFileDirectory)Directory.Packages.props.user')" />
 </Project>
